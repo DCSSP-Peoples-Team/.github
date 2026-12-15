@@ -64,6 +64,23 @@ If you're here, you've applied to join us and reached the **Skills task** stage.
 
 ---
 
+## **Demo projects**
+
+All demo repositories are **private**. When you reach the **Skills task** stage, the People team creates your own private copy of the project matching your role.
+
+| Demo product | Stack | Tracks it serves |
+| :--- | :--- | :--- |
+| **NapSpot Mobile** | React Native (Expo) + TypeScript | QA (mobile), Mobile engineering, UI/UX |
+| **ShortStay Web** | Next.js + TypeScript | QA (web), Frontend, UI/UX, Accessibility |
+| **NapSpot API** | PHP 8.2 + SQLite / MySQL | Backend, QA (API), Security (code review) |
+| **DeskMate Desktop** | Electron + plain JavaScript | Desktop engineering, QA (desktop) |
+| **Security Range** | Local Docker Compose (`127.0.0.1` only) | Security / pentest, SOC / blue team |
+| **Automation Flows** | Node.js + n8n-style workflows + mock LLM | Automation, AI & agents |
+| **Data Insights** | Python, Jupyter, CSV / SQLite | Data & AI analytics |
+| **DevOps Pipeline** | GitHub Actions, Docker, Node.js | DevOps / SRE / IT |
+
+---
+
 ## **Lobby rules**
 
 > [!IMPORTANT]
